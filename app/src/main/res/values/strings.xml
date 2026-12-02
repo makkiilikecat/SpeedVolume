@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpeedVolume</string>
+    <string name="tile_label">速度連動音量</string>
+    <string name="tab_monitor">モニター</string>
+    <string name="tab_tuning">カーブ調整</string>
+    <string name="tab_settings">設定</string>
+    <string name="monitor_subtitle">GPS 速度と出力ゲインをリアルタイム監視</string>
+    <string name="tuning_subtitle">速度レンジ・減衰量・応答性をカスタマイズ</string>
+    <string name="settings_subtitle">出力ガード・権限・バックグラウンド設定</string>
+</resources>
